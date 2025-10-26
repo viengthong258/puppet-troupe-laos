@@ -1,0 +1,106 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>National Puppet Troupe of Laos</title>
+  <meta name="description" content="National Puppet Troupe of Laos — bilingual site (Lao / English) with editable gallery." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">🎭</div>
+        <div class="title">
+          <span data-i18n="org">National Puppet Troupe</span>
+          <small data-i18n="tag">Preserving the Art of Lao Puppetry</small>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="langBtn" class="lang-btn" aria-label="Switch language">Lao</button>
+        <button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <nav id="mainNav" class="nav">
+      <a href="#home" data-i18n="nav_home" class="active">Home</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a>
+      <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section hero">
+      <div class="container hero-inner">
+        <h1 data-i18n="hero_title">National Puppet Troupe of Laos</h1>
+        <p data-i18n="hero_sub">Preserving the Art of Lao Puppetry Since 1979</p>
+        <a href="#about" class="btn" data-i18n="discover">Discover Our Story</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 data-i18n="about_title">About Us</h2>
+        <p data-i18n="about_p1">Founded on January 1, 1979, in Vientiane, the National Puppet Troupe of Laos is dedicated to preserving, promoting, and performing traditional Lao puppet theater for education, entertainment, and cultural diplomacy.</p>
+        <p data-i18n="about_p2">The troupe performs across Laos and participates in cultural exchanges internationally.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section bg-muted">
+      <div class="container">
+        <h2 data-i18n="services_title">Our Services</h2>
+        <ul>
+          <li data-i18n="service_1">Traditional Lao puppet shows for festivals and events</li>
+          <li data-i18n="service_2">Educational performances in schools and universities</li>
+          <li data-i18n="service_3">Interactive puppetry workshops (puppet-making & performance)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2 data-i18n="portfolio_title">Portfolio & Achievements</h2>
+        <p data-i18n="portfolio_p">Since its founding, the National Puppet Troupe has become a cultural ambassador for Laos, showcasing the nation’s artistic soul through puppetry.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="gallery-header">
+          <h2 data-i18n="gallery_title">Gallery</h2>
+          <div>
+            <button id="editToggle" class="btn small" data-i18n="edit_mode_btn">Edit Mode</button>
+            <a id="downloadJSON" class="btn small outline" href="#" download="images.json" data-i18n="download_json">Download images.json</a>
+          </div>
+        </div>
+        <p class="muted" data-i18n="gallery_help">To add or remove images, edit <code>images/images.json</code> in the site folder. Captions are editable when Edit Mode is enabled.</p>
+        <div id="grid" class="gallery-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-dark">
+      <div class="container">
+        <h2 data-i18n="contact_title">Contact Us</h2>
+        <p><strong data-i18n="contact_org">National Puppet Troupe of Laos</strong><br>
+        Ministry of Information, Culture and Tourism<br>
+        Vientiane Capital</p>
+        <p><strong>Phone:</strong> +856 21 XXX XXX<br>
+        <strong>Email:</strong> info@nationalpuppettroupe.la</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> <span data-i18n="org">National Puppet Troupe</span>. <span data-i18n="rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
